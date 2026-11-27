@@ -1,5 +1,5 @@
 window.BDC2 = {
- "asOf": "2026-09-30",
+ "asOf": "2026-10-31",
  "base": {
   "date": "2023-04-30",
   "level": 1000
@@ -13,263 +13,272 @@ window.BDC2 = {
   },
   {
    "date": "2023-05-31",
-   "level": 1005.94,
-   "desmoothed": 1005.94,
-   "ret": 0.0059382227807863504
+   "level": 1006.42,
+   "desmoothed": 1006.42,
+   "ret": 0.0064207574600851
   },
   {
    "date": "2023-06-30",
-   "level": 1023.36,
-   "desmoothed": 1039.03,
-   "ret": 0.01731594134529959
+   "level": 1024.33,
+   "desmoothed": 1039.87,
+   "ret": 0.0177983032210173
   },
   {
    "date": "2023-07-31",
-   "level": 1039.06,
-   "desmoothed": 1052.18,
-   "ret": 0.01534853182298046
+   "level": 1040.91,
+   "desmoothed": 1054.41,
+   "ret": 0.0161786924336893
   },
   {
    "date": "2023-08-31",
-   "level": 1050.12,
-   "desmoothed": 1056.6,
-   "ret": 0.010643663552579596
+   "level": 1053.7,
+   "desmoothed": 1061.81,
+   "ret": 0.0122922361299821
   },
   {
    "date": "2023-09-30",
-   "level": 1062.54,
-   "desmoothed": 1070.8,
-   "ret": 0.011823959011639528
+   "level": 1067.36,
+   "desmoothed": 1076.55,
+   "ret": 0.0129647991468527
   },
   {
    "date": "2023-10-31",
-   "level": 1068.16,
-   "desmoothed": 1066.88,
-   "ret": 0.00529007563217152
+   "level": 1073.65,
+   "desmoothed": 1072.55,
+   "ret": 0.00589108090347876
   },
   {
    "date": "2023-11-30",
-   "level": 1077.97,
-   "desmoothed": 1082.38,
-   "ret": 0.009186342070449572
+   "level": 1084.16,
+   "desmoothed": 1088.73,
+   "ret": 0.00978933109444991
   },
   {
    "date": "2023-12-31",
-   "level": 1091.08,
-   "desmoothed": 1099.95,
-   "ret": 0.012160956314491456
+   "level": 1100.04,
+   "desmoothed": 1111.86,
+   "ret": 0.0146517351195871
   },
   {
    "date": "2024-01-31",
-   "level": 1100.83,
-   "desmoothed": 1104.92,
-   "ret": 0.008935341005836595
+   "level": 1110.54,
+   "desmoothed": 1114.75,
+   "ret": 0.00953669110704722
   },
   {
    "date": "2024-02-29",
-   "level": 1111.09,
-   "desmoothed": 1115.79,
-   "ret": 0.009316403252030004
+   "level": 1121.55,
+   "desmoothed": 1126.38,
+   "ret": 0.00991642251055107
   },
   {
    "date": "2024-03-31",
-   "level": 1123.85,
-   "desmoothed": 1131.92,
-   "ret": 0.011486534804067495
+   "level": 1135.87,
+   "desmoothed": 1145.13,
+   "ret": 0.0127720157806245
   },
   {
    "date": "2024-04-30",
-   "level": 1133.11,
-   "desmoothed": 1136.22,
-   "ret": 0.008242717114476328
+   "level": 1145.91,
+   "desmoothed": 1149.13,
+   "ret": 0.00883743685246254
   },
   {
    "date": "2024-05-31",
-   "level": 1144.21,
-   "desmoothed": 1149.75,
-   "ret": 0.009789683045485909
+   "level": 1157.81,
+   "desmoothed": 1163.48,
+   "ret": 0.010383443775052
   },
   {
    "date": "2024-06-30",
-   "level": 1154.59,
-   "desmoothed": 1159.06,
-   "ret": 0.009075310995488995
+   "level": 1169.8,
+   "desmoothed": 1175.47,
+   "ret": 0.0103527358764463
   },
   {
    "date": "2024-07-31",
-   "level": 1162.02,
-   "desmoothed": 1162.32,
-   "ret": 0.006431800917228392
+   "level": 1178.01,
+   "desmoothed": 1178.42,
+   "ret": 0.00702347797026812
   },
   {
    "date": "2024-08-31",
-   "level": 1171.55,
-   "desmoothed": 1174.68,
-   "ret": 0.008204880675516214
+   "level": 1188.38,
+   "desmoothed": 1191.62,
+   "ret": 0.00879723439179419
   },
   {
    "date": "2024-09-30",
-   "level": 1180.44,
-   "desmoothed": 1182.6,
-   "ret": 0.007585824038629374
+   "level": 1198.9,
+   "desmoothed": 1202.28,
+   "ret": 0.00885920154692688
   },
   {
    "date": "2024-10-31",
-   "level": 1189.97,
-   "desmoothed": 1192.95,
-   "ret": 0.008078475545487462
+   "level": 1209.3,
+   "desmoothed": 1212.39,
+   "ret": 0.00866922040670679
   },
   {
    "date": "2024-11-30",
-   "level": 1199.29,
-   "desmoothed": 1201.88,
-   "ret": 0.007830610778948977
+   "level": 1219.48,
+   "desmoothed": 1222.19,
+   "ret": 0.00842061892023152
   },
   {
    "date": "2024-12-31",
-   "level": 1206.89,
-   "desmoothed": 1207.04,
-   "ret": 0.006337556689007595
+   "level": 1228.76,
+   "desmoothed": 1230.15,
+   "ret": 0.00761003024944658
   },
   {
    "date": "2025-01-31",
-   "level": 1215.6,
-   "desmoothed": 1217.19,
-   "ret": 0.007211215743308852
+   "level": 1238.35,
+   "desmoothed": 1240.07,
+   "ret": 0.00780197220143606
   },
   {
    "date": "2025-02-28",
-   "level": 1221.49,
-   "desmoothed": 1219.15,
-   "ret": 0.004848163333068767
+   "level": 1245.08,
+   "desmoothed": 1242.83,
+   "ret": 0.00543894628212231
   },
   {
    "date": "2025-03-31",
-   "level": 1226.24,
-   "desmoothed": 1222.3,
-   "ret": 0.0038901818074223993
+   "level": 1251.51,
+   "desmoothed": 1248.8,
+   "ret": 0.00516625650513425
   },
   {
    "date": "2025-04-30",
-   "level": 1230.52,
-   "desmoothed": 1225.89,
-   "ret": 0.003489831040472291
+   "level": 1256.63,
+   "desmoothed": 1252.06,
+   "ret": 0.0040839834896409
   },
   {
    "date": "2025-05-31",
-   "level": 1239.63,
-   "desmoothed": 1241.53,
-   "ret": 0.007401454869481627
+   "level": 1266.68,
+   "desmoothed": 1268.73,
+   "ret": 0.00799879962526662
   },
   {
    "date": "2025-06-30",
-   "level": 1249.9,
-   "desmoothed": 1253.32,
-   "ret": 0.008283928779459026
+   "level": 1278.81,
+   "desmoothed": 1283.59,
+   "ret": 0.00957600505827454
   },
   {
    "date": "2025-07-31",
-   "level": 1259.53,
-   "desmoothed": 1262.0,
-   "ret": 0.007710269175028772
+   "level": 1289.43,
+   "desmoothed": 1292.05,
+   "ret": 0.00830903257741302
   },
   {
    "date": "2025-08-31",
-   "level": 1266.89,
-   "desmoothed": 1266.14,
-   "ret": 0.005843236903257809
+   "level": 1297.74,
+   "desmoothed": 1297.1,
+   "ret": 0.00644145664095417
   },
   {
    "date": "2025-09-30",
-   "level": 1275.88,
-   "desmoothed": 1277.3,
-   "ret": 0.007096073760910348
+   "level": 1308.83,
+   "desmoothed": 1311.89,
+   "ret": 0.00854627247769417
   },
   {
    "date": "2025-10-31",
-   "level": 1283.21,
-   "desmoothed": 1282.27,
-   "ret": 0.005743395368037874
+   "level": 1316.92,
+   "desmoothed": 1315.78,
+   "ret": 0.00617869414128678
   },
   {
    "date": "2025-11-30",
-   "level": 1289.99,
-   "desmoothed": 1288.23,
-   "ret": 0.005279855989831406
+   "level": 1324.44,
+   "desmoothed": 1322.47,
+   "ret": 0.00571515476308031
   },
   {
    "date": "2025-12-31",
-   "level": 1297.22,
-   "desmoothed": 1296.04,
-   "ret": 0.005609756308336955
+   "level": 1332.73,
+   "desmoothed": 1331.72,
+   "ret": 0.00625827469779052
   },
   {
    "date": "2026-01-31",
-   "level": 1302.41,
-   "desmoothed": 1298.37,
-   "ret": 0.004001057609051983
+   "level": 1338.64,
+   "desmoothed": 1334.34,
+   "ret": 0.00443721938541994
   },
   {
    "date": "2026-02-28",
-   "level": 1298.31,
-   "desmoothed": 1281.55,
-   "ret": -0.003152209793423633
+   "level": 1335.01,
+   "desmoothed": 1317.76,
+   "ret": -0.00271587500564101
   },
   {
    "date": "2026-03-31",
-   "level": 1297.82,
-   "desmoothed": 1285.95,
-   "ret": -0.00037505694052382134
+   "level": 1335.04,
+   "desmoothed": 1322.7,
+   "ret": 2.62271686254589e-05
   },
   {
    "date": "2026-04-30",
-   "level": 1306.25,
-   "desmoothed": 1306.41,
-   "ret": 0.006497804038575516
+   "level": 1344.23,
+   "desmoothed": 1344.1,
+   "ret": 0.00687698919388007
   },
   {
    "date": "2026-05-31",
-   "level": 1313.84,
-   "desmoothed": 1312.76,
-   "ret": 0.005807001003776113
+   "level": 1352.51,
+   "desmoothed": 1351.08,
+   "ret": 0.00616284410931596
   },
   {
    "date": "2026-06-30",
-   "level": 1315.99,
-   "desmoothed": 1307.4,
-   "ret": 0.001633220232212218
+   "level": 1355.41,
+   "desmoothed": 1346.6,
+   "ret": 0.00214274244104997
   },
   {
    "date": "2026-07-31",
-   "level": 1323.63,
-   "desmoothed": 1322.48,
-   "ret": 0.005811749446178904
+   "level": 1363.72,
+   "desmoothed": 1362.15,
+   "ret": 0.00613115976558922
   },
   {
    "date": "2026-08-31",
-   "level": 1334.2,
-   "desmoothed": 1336.97,
-   "ret": 0.00798415592222761
+   "level": 1375.04,
+   "desmoothed": 1377.47,
+   "ret": 0.00830317432713557
   },
   {
    "date": "2026-09-30",
-   "level": 1343.61,
-   "desmoothed": 1344.69,
-   "ret": 0.0070509476575768
+   "level": 1385.04,
+   "desmoothed": 1385.55,
+   "ret": 0.00726856998700214
+  },
+  {
+   "date": "2026-10-31",
+   "level": 1390.48,
+   "desmoothed": 1384.73,
+   "ret": 0.00393417359467557
   }
  ],
  "stats": {
-  "Months of data": 41,
+  "Months of data": 42,
   "Fund weight (equal)": 0.2,
-  "Avg monthly total return": 0.007236313747484616,
-  "Annualised total return": 0.09029330477702602,
-  "Annualised volatility (reported)": 0.012600439856228485,
-  "Max drawdown (reported)": -0.003526084475786506,
-  "Lag-1 autocorrelation \u03c6": 0.577962850399538,
-  "Annualised volatility (de-smoothed)": 0.024634678838096745,
-  "Volatility multiple": 1.9550649913161287,
-  "Max drawdown (de-smoothed)": -0.012948320921362999,
-  "Std error of \u03c6 (\u22481/\u221an)": 0.15617376188860607
+  "Avg monthly total return": 0.00788684615056777,
+  "Annualised total return": 0.0987644877559633,
+  "Annualised volatility (reported)": 0.0132649120444698,
+  "Max drawdown (reported)": -0.00271587500564086,
+  "Lag-1 autocorrelation \u03c6": 0.575762900741221,
+  "Annualised volatility (de-smoothed)": 0.0258359910998077,
+  "Volatility multiple": 1.94769411310035,
+  "Max drawdown (de-smoothed)": -0.0124238576009132,
+  "Std error of \u03c6 (\u22481/\u221an)": 0.154303349962092,
+  "Annualised volatility": 0.0132649120444698,
+  "Max drawdown": -0.00271587500564086,
+  "Return autocorrelation \u03c6": 0.575762900741221
  },
  "constituents": [
   {
@@ -277,36 +286,36 @@ window.BDC2 = {
    "fund": "Ares Strategic Income Fund",
    "sponsor": "Ares",
    "weight": 0.2,
-   "yield": 0.09635069314349944
+   "yield": 0.0969317753486619
   },
   {
    "code": "BCRED",
    "fund": "Blackstone Private Credit Fund",
    "sponsor": "Blackstone",
    "weight": 0.2,
-   "yield": 0.0918757975329647
+   "yield": 0.0923866552609068
   },
   {
    "code": "OCIC",
    "fund": "Blue Owl Credit Income Corp",
    "sponsor": "Blue Owl",
    "weight": 0.2,
-   "yield": 0.09203501094091902
+   "yield": 0.0922368421052632
   },
   {
    "code": "HLEND",
    "fund": "HPS Corporate Lending Fund",
    "sponsor": "HPS / BlackRock",
    "weight": 0.2,
-   "yield": 0.0785276073619632
+   "yield": 0.0978688524590164
   },
   {
    "code": "ADS",
    "fund": "Apollo Debt Solutions BDC",
    "sponsor": "Apollo",
    "weight": 0.2,
-   "yield": 0.09083263246425567
+   "yield": 0.0908326324642557
   }
  ],
- "generated": "2026-11-06T15:35"
+ "generated": "2026-11-27T18:25"
 };

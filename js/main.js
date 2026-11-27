@@ -62,7 +62,8 @@
   document.getElementById("keyStats").innerHTML = keyStats.map(function (s) {
     return "<div><dt>" + s[0] + "</dt><dd>" + s[1] + "</dd></div>";
   }).join("");
-  document.getElementById("asOfTop").textContent = "As of " + fmtDate(last.date) + ". Total return, USD.";
+  document.getElementById("asOfTop").textContent = "As of " + fmtDate(last.date) + ". Total return, USD." +
+    (last.date === "2026-10-31" ? " October provisional: 4 of 5 constituents, ADS NAV pending." : "");
   document.getElementById("asOfCons").textContent = "As of " + fmtDate(last.date);
   document.getElementById("factBase").textContent = "1,000 on " + fmtDate(data.base.date);
   document.getElementById("factCount").textContent = data.constituents.length;
