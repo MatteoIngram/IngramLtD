@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ingram Terminal | Ingram Ltd</title>
+  <meta name="description" content="Historical NAVs, distributions and total returns for the Ingram US Non-Traded BDC Index and its constituent funds, with Excel download.">
+  <meta property="og:title" content="Ingram US Non-Traded BDC Index">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Code+Pro:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/terminal.css">
+</head>
+<body>
+
+<a class="skip-link" href="#content">Skip to content</a>
+
+<div class="utility-bar">
+  <div class="container utility-bar__inner">
+    <span>United Kingdom</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a href="index.html" class="logo" aria-label="Ingram Ltd home">
+      <img src="img/logo.svg" alt="" width="28" height="28">
+      <span>Ingram</span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html#overview">Indices</a>
+      <a href="terminal.html" aria-current="page">Terminal</a>
+      <a href="index.html#methodology">Methodology</a>
+      <a href="index.html#documents">Research</a>
+      <a href="index.html#about">About us</a>
+    </nav>
+    <a href="index.html#contact" class="btn btn--outline site-header__cta">Contact us</a>
+  </div>
+</header>
+
+<main id="content">
+
+  <div class="container">
+    <ol class="breadcrumb">
+      <li><a href="index.html">Home</a></li>
+      <li aria-current="page">Terminal</li>
+    </ol>
+  </div>
+
+  <section class="term-head">
+    <div class="container">
+      <h1>Ingram Terminal</h1>
+      <p>Monthly NAVs, distributions and total returns for the index and each constituent fund, from SEC filings. Export any view to Excel.</p>
+      <form class="cmd" id="cmdForm" autocomplete="off">
+        <label for="cmdInput">CMD</label>
+        <input id="cmdInput" type="text" spellcheck="false" placeholder="e.g. BCRED HP" aria-describedby="cmdHelp">
+        <button type="submit">GO</button>
+      </form>
+      <p class="cmd-help" id="cmdHelp">Type a ticker and a function, then press Enter: <code>INDEX</code> <code>ASIF</code> <code>BCRED</code> <code>OCIC</code> <code>HLEND</code> <code>ADS</code> with <code>DES</code> description, <code>GP</code> chart, <code>HP</code> history, <code>DVD</code> distributions. <code>XLS</code> downloads the current view.</p>
+      <p class="cmd-msg" id="cmdMsg" role="status"></p>
+    </div>
+  </section>
+
+  <div class="container term">
+    <aside class="monitor" aria-label="Securities">
+      <h2>MONITOR</h2>
+      <div id="monitor"></div>
+      <div class="monitor__dl">
+        <button type="button" class="btn btn--solid" id="dlView">Export this view (.xlsx)</button>
+        <button type="button" class="btn btn--outline" id="dlAll">Download full dataset (.xlsx)</button>
+      </div>
+      <p class="monitor__note" id="monNote"></p>
+    </aside>
+
+    <section class="panel" aria-live="polite">
+      <div class="panel__top">
+        <div>
+          <p class="panel__ticker" id="pTicker"></p>
+          <h2 class="panel__title" id="pTitle"></h2>
+        </div>
+        <div class="panel__last" id="pLast"></div>
+      </div>
+      <div class="fn-tabs" role="tablist" id="fnTabs">
+        <button type="button" role="tab" data-fn="DES"><b>DES</b>Description</button>
+        <button type="button" role="tab" data-fn="GP"><b>GP</b>Chart</button>
+        <button type="button" role="tab" data-fn="HP"><b>HP</b>Historical prices</button>
+        <button type="button" role="tab" data-fn="DVD"><b>DVD</b>Distributions</button>
+      </div>
+      <div class="controls" id="controls">
+        <label>From <input type="month" id="from"></label>
+        <label>To <input type="month" id="to"></label>
+        <label id="cmpWrap"><input type="checkbox" id="cmp" checked> Compare with index</label>
+        <span class="spacer"></span>
+        <label>Range
+          <select id="range">
+            <option value="all">Since launch</option>
+            <option value="36">3 years</option>
+            <option value="12">1 year</option>
+            <option value="ytd">Year to date</option>
+          </select>
+        </label>
+      </div>
+      <div id="view"></div>
+      <p class="panel__src" id="pSrc"></p>
+    </section>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__cols">
+      <div>
+        <h4>Indices</h4>
+        <a href="index.html#overview">US Non-Traded BDC Index</a>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <a href="terminal.html">Terminal</a>
+        <a href="index.html#methodology">Methodology</a>
+        <a href="index.html#documents">Documents</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="index.html#about">About us</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+    <div class="site-footer__legal">
+      <p><strong>Important information.</strong> This website is for information purposes only. The Ingram US Non-Traded BDC Index is a hypothetical index calculated by Ingram Ltd from publicly available SEC filings. It is not an investment product and nothing on this website constitutes an offer, solicitation, investment recommendation or financial promotion. Past performance is not a reliable indicator of future results.</p>
+      <p>&copy; <span id="year"></span> Ingram Ltd. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="data/bdc2.js"></script>
+<script src="data/funds.js"></script>
+<script src="js/terminal.js"></script>
+</body>
+</html>

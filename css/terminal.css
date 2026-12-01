@@ -1,0 +1,85 @@
+/* Ingram Terminal - extends site.css */
+
+.term-head { padding: 28px 0 20px; border-bottom: 1px solid var(--line); }
+.term-head h1 { font-size: 32px; margin-bottom: 4px; }
+.term-head p { color: var(--grey-1); margin: 0; }
+
+/* Command bar */
+.cmd { display: flex; align-items: stretch; margin-top: 20px; border: 2px solid var(--black); max-width: 720px; }
+.cmd label { background: var(--black); color: #fff; font-weight: 700; font-size: 14px; padding: 10px 12px; display: flex; align-items: center; letter-spacing: .04em; }
+.cmd input { flex: 1; min-width: 0; border: 0; padding: 10px 12px; font: 600 16px/1.2 "Source Code Pro", Consolas, monospace; text-transform: uppercase; }
+.cmd input:focus { outline: none; background: #fafafa; }
+.cmd button { border: 0; border-left: 2px solid var(--black); background: #fff; font: 700 14px/1 inherit; font-family: inherit; padding: 0 16px; cursor: pointer; }
+.cmd button:hover { background: var(--black); color: #fff; }
+.cmd-help { font-size: 13px; color: var(--grey-1); margin: 8px 0 0; }
+.cmd-help code { font-family: "Source Code Pro", Consolas, monospace; color: var(--black); background: var(--bg-grey); padding: 1px 5px; }
+.cmd-msg { font-size: 13px; color: var(--neg); min-height: 18px; margin: 4px 0 0; }
+
+/* Layout */
+.term { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 32px; padding-top: 28px; padding-bottom: 56px; }
+
+/* Security monitor */
+.monitor { border-top: 2px solid var(--black); align-self: start; min-width: 0; }
+.monitor h2 { font-size: 13px; color: var(--grey-1); font-weight: 600; margin: 10px 0 6px; letter-spacing: .04em; }
+.sec { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; width: 100%; text-align: left; background: #fff; border: 0; border-bottom: 1px solid var(--line); padding: 12px 10px; font: inherit; cursor: pointer; border-left: 3px solid transparent; }
+.sec:hover { background: var(--bg-grey); }
+.sec.is-active { border-left-color: var(--black); background: var(--bg-grey); }
+.sec__code { font-weight: 700; color: var(--black); }
+.sec__val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.sec__name { font-size: 13px; color: var(--grey-1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sec__chg { font-size: 13px; text-align: right; font-variant-numeric: tabular-nums; }
+.pos { color: #0a6b3d; }
+.neg { color: var(--neg); }
+.monitor__dl { margin-top: 20px; display: grid; gap: 8px; }
+.monitor__dl .btn { text-align: center; }
+.monitor__note { font-size: 12px; color: var(--grey-2); margin-top: 10px; }
+
+/* Main panel */
+.panel__top { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+.panel__ticker { font-size: 13px; font-weight: 700; color: var(--grey-1); letter-spacing: .04em; margin: 0; }
+.panel__title { font-size: 26px; margin: 2px 0 0; }
+.panel__last { text-align: right; }
+.panel__last strong { display: block; font-size: 28px; font-variant-numeric: tabular-nums; color: var(--black); }
+.panel__last span { font-size: 14px; font-variant-numeric: tabular-nums; }
+
+.fn-tabs { display: flex; gap: 0; margin: 18px 0 0; border-bottom: 1px solid var(--line); overflow-x: auto; }
+.fn-tabs button { background: none; border: 0; border-bottom: 3px solid transparent; padding: 10px 14px 9px; font: 600 15px/1.2 inherit; font-family: inherit; cursor: pointer; color: var(--text); white-space: nowrap; }
+.fn-tabs button b { font-family: "Source Code Pro", Consolas, monospace; font-size: 13px; background: var(--black); color: #fff; padding: 1px 5px; margin-right: 6px; }
+.fn-tabs button.is-active { border-bottom-color: var(--black); color: var(--black); }
+
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 14px 0; font-size: 14px; }
+.controls label { display: flex; align-items: center; gap: 6px; color: var(--grey-1); }
+.controls select, .controls input[type="month"] { font: inherit; padding: 5px 6px; border: 1px solid var(--line); background: #fff; color: var(--text); }
+.controls .spacer { flex: 1; }
+
+.kv { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); margin: 0 0 18px; }
+.kv div { padding: 12px 12px 12px 0; border-bottom: 1px solid var(--line); }
+.kv div:not(:nth-child(4n+1)) { padding-left: 12px; border-left: 1px solid var(--line); }
+.kv dt { font-size: 13px; color: var(--grey-1); }
+.kv dd { margin: 2px 0 0; font-size: 20px; font-weight: 600; color: var(--black); font-variant-numeric: tabular-nums; }
+
+.chart { width: 100%; height: auto; display: block; }
+.chart text { font-family: "Source Sans 3", Arial, sans-serif; font-size: 12px; fill: var(--grey-1); }
+.chart .grid { stroke: #ececec; }
+.chart .axis { stroke: var(--black); }
+.chart .l1 { fill: none; stroke: var(--black); stroke-width: 2; }
+.chart .l2 { fill: none; stroke: var(--blue); stroke-width: 2; stroke-dasharray: 5 4; }
+.legend { display: flex; gap: 20px; font-size: 13px; color: var(--grey-1); margin: 6px 0 0; }
+.legend i { display: inline-block; width: 22px; height: 0; border-top: 2px solid var(--black); vertical-align: middle; margin-right: 6px; }
+.legend i.dash { border-top: 2px dashed var(--blue); }
+
+.term .data-table td, .term .data-table th { font-variant-numeric: tabular-nums; }
+.table-scroll { max-height: 560px; overflow: auto; border-bottom: 1px solid var(--line); }
+.table-scroll thead th { position: sticky; top: 0; background: #fff; }
+.panel__src { font-size: 12px; color: var(--grey-2); margin-top: 10px; }
+
+@media (max-width: 900px) {
+  .term { grid-template-columns: minmax(0, 1fr); }
+  .kv { grid-template-columns: repeat(2, 1fr); }
+  .kv div:not(:nth-child(4n+1)) { padding-left: 0; border-left: 0; }
+  .kv div:nth-child(2n) { padding-left: 12px; border-left: 1px solid var(--line); }
+}
+
+[hidden] { display: none !important; }
+@media (max-width: 600px) { .panel__top { flex-direction: column; align-items: flex-start; } .panel__last { text-align: left; } }
+.panel { min-width: 0; }
