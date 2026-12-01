@@ -260,7 +260,7 @@
     }
   }
   function exportView() {
-    saveBook([{ name: current.sheet, head: current.head, body: current.body }], "Ingram_" + current.sheet.replace(/\s+/g, "_") + "_" + stamp());
+    saveBook([{ name: current.sheet, head: current.head, body: current.body.concat([[], ["Source: Ingram Ltd, BDC\u00b2 Index. \u00a9 Ingram Ltd. Use subject to https://ingramltd.com/terms.html"]]) }], "Ingram_" + current.sheet.replace(/\s+/g, "_") + "_" + stamp());
   }
   function exportAll() {
     var sheets = [{
@@ -268,7 +268,10 @@
       body: [["Data as of", IX.asOf], ["Generated", FD.generated], ["Source", "SEC filings (Class I shares), compiled by Ingram Ltd"],
         ["Index", "Equal-weighted total return of five US non-traded BDCs, base 1,000 at 30 Apr 2023"],
         ["Distributions", "By record month, including supplemental and special payments"],
-        ["Disclaimer", "For information only. Not an offer or investment recommendation. Past performance is not a reliable indicator of future results."]]
+        ["Disclaimer", "For information only. Not an offer or investment recommendation. Past performance is not a reliable indicator of future results."],
+        ["Copyright", "\u00a9 " + new Date().getFullYear() + " Ingram Ltd. Index values and data are protected by copyright and database rights."],
+        ["Licence", "Personal and internal research use only, with attribution: Source: Ingram Ltd, BDC\u00b2 Index. Use in financial products, as a benchmark, or redistribution requires a written licence."],
+        ["Terms", "https://ingramltd.com/terms.html"]]
     }, {
       name: "BDC2 Index", head: ["Date", "Index level", "Total return (1M)", "De-smoothed level"],
       body: SECS.INDEX.rows.map(function (r) { return [r.date, r.px, r.ret, r.ds]; })
